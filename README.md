@@ -16,7 +16,6 @@
 <br clear="left"/>
 <br/>
 
-![My GitHub Game](shooter.gif)
-
-
-
+<p align="center">
+  <a href="https://git-wrapped.com/2026/matheus-foscarinid"><img src="https://git-wrapped.com/api/github/wrapped-card?username=matheus-foscarinid&theme=0" alt="@matheus-foscarinid's GitHub Wrapped 2026"></a>
+</p>
